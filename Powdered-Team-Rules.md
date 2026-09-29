@@ -7,4 +7,4 @@
 - Commit and merge as frequently as possible; do not leave code checked out for long times.
 - For large changes (developer discretion) request a code review and have someone else merge your code.
 ## Code Etiquette/Formatting:
-- For any public or protected methods, leave a one line /// <summary> </summary> comment describing your method
+- For any public or protected methods, leave a one line `/// <summary> </summary>` [summary](https://dev.to/ravi-vishwakarma-hash/comprehensive-guide-to-documentation-comments-in-c-379d) describing your method
