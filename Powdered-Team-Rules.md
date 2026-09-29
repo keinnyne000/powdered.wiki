@@ -1,5 +1,9 @@
 # Welcome to the team wiki for Powdered!
+## Making Issues:
+- Always make an issue for features/bugs.
+- Always include a "Definition of done" section listing what needs to be complete for the issue to be resolved.
 ## Commit Rules/Guidelines:
+- Never commit without making an associated issue.
 - Never commit breaking changes to main.
 - Never modify a scene (.tscn) that someone else has checked out!
 - Always create an issue and associated pull request and link it to the project for any code you write.
